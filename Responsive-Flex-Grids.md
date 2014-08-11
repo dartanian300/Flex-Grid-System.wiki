@@ -48,35 +48,27 @@ Unlike the Flex Grids, **all Responsive Flex Grid elements have margins**.  This
 
 <br />
 #### Examples ####
-**Two Columns**
+**Two Small Columns on Small and Medium, Two ~50% Columns on Large and xLarge**
 
     <div class="grid">
-        <div class="two columns alpha"></div>
-        <div class="two columns omega"></div>
+        <div class="sm-two lg-six columns"></div>
+        <div class="sm-two lg-six columns"></div>
     </div>
 
-**Three Columns**
+**Three Small Columns on Small, Three ~33% Columns on Medium, Large, & xLarge**
 
     <div class="grid">
-        <div class="four columns alpha"></div>
-        <div class="four columns"></div>
-        <div class="four columns omega"></div>
+        <div class="sm-one md-four columns"></div>
+        <div class="sm-one md-four columns"></div>
+        <div class="sm-one md-four columns"></div>
     </div>
 
-**Four Columns**
+**Four Columns with Width of Contents on Small, Four ~25% Columns on Medium, Large, & xLarge **
 
     <div class="grid">
-        <div class="three columns alpha"></div>
-        <div class="three columns"></div>
-        <div class="three columns"></div>
-        <div class="three columns omega"></div>
+        <div class="md-three columns"></div>
+        <div class="md-three columns"></div>
+        <div class="md-three columns"></div>
+        <div class="md-three columns"></div>
     </div>
-
-**Sidebar Layout**
-
-    <div class="grid">
-        <div class="four columns alpha"></div>   /* sidebar */
-        <div class="eight columns omega"></div>  /* content */
-    </div>
-
 
