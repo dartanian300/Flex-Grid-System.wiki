@@ -1,6 +1,17 @@
 ## Responsive Flex Grids ##
 Responsive Flex Grids are the second type of grid.
 
+They are used for resizing elements based on the browser's width.
+
+#### Usage ####
+
+Flex has 4 semantic sizes it uses to determine the widths of its grids:
+
+* small    `sm-`     
+* medium   `md-`
+* large    `lg-`
+* xlarge   `xlg-`
+
 To use them, simply type a number - `one` through `twelve` - followed by either `column` or `columns` as 2 separate classes on the same element.
 
 <br />
