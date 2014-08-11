@@ -26,6 +26,7 @@ There are 2 classes - `alpha` and `omega` - that are used in conjunction with Fl
 * `omega` should be applied to the **last** element in a row.  It removes `margin-right`.
 
 **If you use 12 columns or `class="full columns"`, you do not need to use `alpha` or `omega`.**
+
 <br />
 #### Examples ####
 **Two Columns** would look like so:
