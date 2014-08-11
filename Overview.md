@@ -26,7 +26,7 @@ There are 2 classes - `alpha` and `omega` - that are used in conjunction with Fl
 
 **If you use 12 columns or `class="full columns"`, you do not need to use `alpha` or `omega`.**
 
-#### For example ####
+#### Examples ####
 **Two Columns** would look like so:
 
 `<div class="two columns alpha"></div>  <div class="two columns omega"></div>`
