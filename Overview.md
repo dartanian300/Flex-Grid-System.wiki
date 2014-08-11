@@ -1,3 +1,10 @@
+## Setup ##
+All grids must be nested within the `grid` class.  This enables all the styling.
+
+An optional feature within the `grid` class is the `row` class.  Use it to make sure that your rows clear other rows and also to apply `margin-bottom`
+
+## The Grids ##
+
 The Flex Grid Framework is based on a 12 column layout, meaning that 12 `divs` of 1 column each would span the width of the parent.  It is composed of 2 main grid types:
 
 * Flex Grids
