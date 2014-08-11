@@ -27,6 +27,17 @@ To use these grids, use one of the above prefixes followed by a number - `one` t
 **Example:** `<div class="sm-twelve columns"></div>`
 
 <br />
+#### Sizing ####
+
+Flex takes the mobile-first approach and collapses the responsive sizing so that you don't need repetitive classes.
+
+What that means is that Flex will use the next smallest sizing available.
+
+For example, if you have only `sm-twelve columns` on an element, it will always remain that width.
+
+If you add `lg-four`, then it will use the `sm-twelve` sizing for both `sm` and `md`, and then use the `lg-four` sizing for both `lg` and `xlg`.
+
+<br />
 #### Responsive Flex Grid Margins ####
 
 The margins are applied to both the left and the right of the element, meaning that 1/2 the gutter is on each element.
