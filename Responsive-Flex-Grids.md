@@ -63,7 +63,7 @@ Unlike the Flex Grids, **all Responsive Flex Grid elements have margins**.  This
         <div class="sm-one md-four columns"></div>
     </div>
 
-**Four Columns with Width of Contents on Small, Four ~25% Columns on Medium, Large, & xLarge **
+**Four Columns with Width of Contents on Small, Four ~25% Columns on Medium, Large, & xLarge**
 
     <div class="grid">
         <div class="md-three columns"></div>
