@@ -15,6 +15,8 @@ Flex Grids are the standard type of grid.
 
 To use them, simply type a number - `one` through `twelve` - followed by either `column` or `columns` as 2 separate classes on the same element.
 
+#### Flex Grid Margins ####
+
 The margins are applied to both the left and the right of the element, meaning that 1/2 the gutter is on each element.
 
 There are 2 classes - `alpha` and `omega` - that are used in conjunction with Flex Grids.
