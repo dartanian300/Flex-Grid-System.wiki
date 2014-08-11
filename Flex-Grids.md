@@ -37,7 +37,7 @@ There are 2 classes - `alpha` and `omega` - that are used in conjunction with Fl
 
 `<div class="grid">`
 
-    `<div class="three columns alpha"></div>  <div class="three columns"></div>   <div class="three columns omega"></div>`
+    <div class="three columns alpha"></div>  <div class="three columns"></div>   <div class="three columns omega"></div>
 
 `</div>`
 
