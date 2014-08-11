@@ -1,4 +1,3 @@
-
 ## Flex Grids ##
 Flex Grids are the standard type of grid.
 
@@ -19,8 +18,11 @@ There are 2 classes - `alpha` and `omega` - that are used in conjunction with Fl
 <br />
 #### Examples ####
 **Two Columns** would look like so:
+`<div class="grid">`
 
-`<div class="two columns alpha"></div>   <div class="two columns omega"></div>`
+    `<div class="two columns alpha"></div>   <div class="two columns omega"></div>`
+
+`</div>`
 
 **Three Columns**
 
