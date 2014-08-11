@@ -33,7 +33,9 @@ Flex takes the mobile-first approach and collapses the responsive sizing so that
 
 What that means is that **Flex will use the next smallest sizing available**.
 
-For example, if you have only `sm-twelve columns` on an element, it will always remain that width.
+**For Example:**
+
+If you have only `sm-twelve columns` on an element, it will always remain that width.
 
 If you add `lg-four`, then it will use the `sm-twelve` sizing for both `sm` and `md`, and then use the `lg-four` sizing for both `lg` and `xlg`.
 
