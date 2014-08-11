@@ -7,10 +7,19 @@ They are used for resizing elements based on the browser's width.
 
 Flex has 4 semantic sizes it uses to determine the widths of its grids:
 
-* small    `sm-`     
-* medium   `md-`
-* large    `lg-`
-* xlarge   `xlg-`
+* small   
+* medium
+* large
+* xlarge
+
+Each size has a CSS class prefix and default width associated with it.  They are as followed:
+
+
+* `sm-` 400px
+* `md-` 600px
+* `lg-` 900px
+* `xlg-` 1200px
+
 
 To use them, simply type a number - `one` through `twelve` - followed by either `column` or `columns` as 2 separate classes on the same element.
 
