@@ -31,7 +31,7 @@ There are 2 classes - `alpha` and `omega` - that are used in conjunction with Fl
 #### Examples ####
 **Two Columns** would look like so:
 
-`<div class="two columns alpha"></div>  <div class="two columns omega"></div>`
+`<div class="two columns alpha"></div> <br /> <div class="two columns omega"></div>`
 
 **Three Columns**
 
