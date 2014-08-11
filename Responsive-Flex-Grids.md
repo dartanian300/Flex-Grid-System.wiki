@@ -31,7 +31,7 @@ To use these grids, use one of the above prefixes followed by a number - `one` t
 
 Flex takes the mobile-first approach and collapses the responsive sizing so that you don't need repetitive classes.
 
-What that means is that Flex will use the next smallest sizing available.
+What that means is that **Flex will use the next smallest sizing available**.
 
 For example, if you have only `sm-twelve columns` on an element, it will always remain that width.
 
