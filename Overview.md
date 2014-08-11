@@ -4,7 +4,18 @@ The Flex Grid Framework is based on a 12 column layout, meaning that 12 `divs` o
 * Responsive Flex Grids
 
 ## Flex Grids ##
-Flex Grids are the standard type of grid.  The margins are applied to both the left and the right of the element, meaning that 1/2 the gutter is on each element.
+Flex Grids are the standard type of grid.
+
+To use them, simply type a number - `one` through `twelve` - followed by either `column` or `columns`.
+
+#### For example ####
+Two divs each being half the parent's width would look like so:
+`<div class="two columns"></div>
+
+<div class="two columns"></div>`
+
+
+The margins are applied to both the left and the right of the element, meaning that 1/2 the gutter is on each element.
 
 There are 2 classes - `alpha` and `omega` - that are used in conjunction with Flex Grids.
 
