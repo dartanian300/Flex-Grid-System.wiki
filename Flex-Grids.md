@@ -19,24 +19,25 @@ There are 2 classes - `alpha` and `omega` - that are used in conjunction with Fl
 #### Examples ####
 **Two Columns** would look like so:
 
-`<div class="grid">`
-
-    `<div class="two columns alpha"></div>   <div class="two columns omega"></div>`
-
-`</div>`
+    <div class="grid">
+        <div class="two columns alpha"></div>
+        <div class="two columns omega"></div>
+    </div>
 
 **Three Columns**
 
-`<div class="grid">`
-
-    `<div class="four columns alpha"></div>   <div class="four columns"></div>   <div class="four columns omega"></div>`
-
-`</div>`
+    <div class="grid">
+        <div class="four columns alpha"></div>
+        <div class="four columns"></div>
+        <div class="four columns omega"></div>
+    </div>
 
 **Four Columns**
 
     <div class="grid">
-        <div class="three columns alpha"></div>  <div class="three columns"></div>   <div class="three columns omega"></div>
+        <div class="three columns alpha"></div>
+        <div class="three columns"></div>
+        <div class="three columns omega"></div>
     </div>
 
 
