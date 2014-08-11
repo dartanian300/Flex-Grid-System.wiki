@@ -1,4 +1,12 @@
-The Flex Grid Framework is composed of 2 main grid types:
+The Flex Grid Framework is based on a 12 column layout, meaning that 12 `divs` of 1 column each would span the width of the parent.  It is composed of 2 main grid types:
 
 * Flex Grids
 * Responsive Flex Grids
+
+## Flex Grids ##
+Flex Grids are the standard type of grid.  The margins are applied to both the left and the right of the element, meaning that 1/2 the gutter is on each element.
+
+There are 2 classes - `alpha` and `omega` - that are used in conjunction with Flex Grids.
+
+* `alpha` should be applied to the **first** element in a row.  It removes `margin-left`.
+* `omega` should be applied to the **last** element in a row.  It removes `margin-right`.
