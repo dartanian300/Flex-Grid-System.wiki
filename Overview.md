@@ -9,10 +9,18 @@ Flex Grids are the standard type of grid.
 To use them, simply type a number - `one` through `twelve` - followed by either `column` or `columns`.
 
 #### For example ####
-Two divs each being half the parent's width would look like so:
-`<div class="two columns"></div>
+**Two Columns** would look like so:
 
-<div class="two columns"></div>`
+`<div class="two columns"></div>  <div class="two columns"></div>`
+
+**Three Columns**
+
+`<div class="four columns"></div>  <div class="four columns"></div>   <div class="four columns"></div>`
+
+**Four Columns**
+
+`<div class="three columns"></div>  <div class="three columns"></div>   <div class="three columns"></div>`
+
 
 
 The margins are applied to both the left and the right of the element, meaning that 1/2 the gutter is on each element.
