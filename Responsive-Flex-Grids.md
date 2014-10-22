@@ -6,7 +6,7 @@ They are used for resizing elements based on the browser's width.
 <br />
 #### Usage ####
 
-Flex has 4 semantic sizes it uses to determine the widths of its grids:
+Out of the package, Flex has 4 semantic sizes it uses to determine the widths of its grids:
 
 * small   
 * medium
@@ -16,10 +16,10 @@ Flex has 4 semantic sizes it uses to determine the widths of its grids:
 Each size has a CSS class prefix and default width associated with it.  They are as followed:
 
 
-* `sm-` 400px
-* `md-` 600px
-* `lg-` 900px
-* `xlg-` 1200px
+* `sm-` 0em
+* `md-` 37.5em
+* `lg-` 62.5em
+* `xlg-` 81.25em
 
 
 To use these grids, use one of the above prefixes followed by a number - `one` through `twelve` - with the additional class of either `column` or `columns`.
@@ -31,7 +31,7 @@ To use these grids, use one of the above prefixes followed by a number - `one` t
 
 Flex takes the mobile-first approach and collapses the responsive sizing so that you don't need repetitive classes.
 
-What that means is that **Flex will use the next smallest sizing available**.
+What that means is that **Flex will use the next smallest sizing available**.  In other words, if you have a `sm-` size defined and a `lg-` size defined, the `sm-` rules will be used until the browser reaches the `lg-` width.
 
 **For Example:**
 
@@ -44,7 +44,7 @@ If you add `lg-four`, then it will use the `sm-twelve` sizing for both `sm` and 
 
 The margins are applied to both the left and the right of the element, meaning that 1/2 the gutter is on each element.
 
-Unlike the Flex Grids, **all Responsive Flex Grid elements have margins**.  This is to ensure uniform margins during resizing.
+Unlike the Standard Flex Grids, **all Responsive Flex Grid elements have margins**.  This is to ensure uniform margins during resizing.
 
 <br />
 #### Examples ####
