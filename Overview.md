@@ -1,3 +1,8 @@
+## Installation ##
+Simply include Flex in the `<head>` like you would any other CSS file:
+
+`<link rel="stylesheet" href="flex.css">`
+
 ## Setup ##
 All grids must be nested within the `grid` class.  This enables all the styling.
 
@@ -9,3 +14,5 @@ The Flex Grid Framework is a class-based grid system based on a 12 column layout
 
 * Flex Grids
 * Responsive Flex Grids
+
+Both types support offsets and parent-based sizing.
