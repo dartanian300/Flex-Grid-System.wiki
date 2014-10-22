@@ -4,9 +4,17 @@ Flex comes with 2 different types of grids:
 * Standard
 * Responsive
 
-Standard grids are put onto the page and never change.  If a grid is `50%`, it will always be `50%`.
+`Standard grids` are put onto the page and never change.  If a grid is `50%`, it will always be `50%`.
 
-Responsive grids are special.  They allow you to set a grid to, say, `25%` at one viewport width, and `42%` at another.  They're very powerful and one of the main focuses of Flex.
+`Responsive grids` are special.  They allow you to set a grid to, say, `25%` at one viewport width, and `42%` at another.  They're very powerful and one of the main focuses of Flex.
+
+## Features ##
+Flex also comes with some powerful features.  Here's a list:
+
+* Offsets
+* `Fractional columns sizes`
+* `Parent-Based sizing `
+* Easy customization
 
 ## Flex Grids ##
 Flex Grids are the standard type of grid.
