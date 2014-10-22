@@ -1,4 +1,14 @@
 ## Flex Grids ##
+Flex comes with 2 different types of grids:
+
+* Standard
+* Responsive
+
+Standard grids are put onto the page and never change.  If a grid is `50%`, it will always be `50%`.
+
+Responsive grids are special.  They allow you to set a grid to, say, `25%` at one viewport width, and `42%` at another.  They're very powerful and one of the main focuses of Flex.
+
+## Flex Grids ##
 Flex Grids are the standard type of grid.
 
 To use them, simply type a number - `one` through `twelve` - followed by either `column` or `columns` as 2 separate classes on the same element.
